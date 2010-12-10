@@ -35,6 +35,11 @@ Message Expansion -- Actor / Target
       <td>$mself</td>
       <td>???</td>
     </tr>
+    <tr>
+      <td>capitalization</td>
+      <td>$u</td>
+      <td>$U</td>
+    </tr>
   </tbody>
 </table>
 
