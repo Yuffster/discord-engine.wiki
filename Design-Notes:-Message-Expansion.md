@@ -52,7 +52,7 @@ I'm not a historian — this is just the style I've seen in most of the bases I'
 * You jump over $N.  *You jump over **the lazy dog**.*
 * $n jumps over you. ***The quick brown fox** jumps over you.*
 * $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
-* $n rakes $N with $s vicious claws! ***The quick brown fox rakes **the lazy dog** with its vicious claws!*
+* $n rakes $N with $s vicious claws! ***The quick brown fox** rakes **the lazy dog** with **its** vicious claws!*
 
 Disco (aka Gollum) style
 -------
@@ -223,3 +223,9 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 * Actor: ***You** give **Jill** a pep-talk.  **Her** glass is half-full!*
 * Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
 * Others: ***Jack** give**s** **Jill** a pep-talk.  **Her** glass is half-full!*
+
+#### %You rake%s %Name with %your vicious claws!
+
+* Actor: ***You** rake **Jill** with **your** vicious claws!
+* Target: ***Jack** rake**s** **you** with **his** vicious claws!*
+* Others: ***Jack** rake**s** **Jill** with **his** vicious claws!*
