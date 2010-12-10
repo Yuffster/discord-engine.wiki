@@ -226,6 +226,6 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 
 #### %You rake%s %Name with %your vicious claws!
 
-* Actor: ***You** rake **Jill** with **your** vicious claws!
+* Actor: ***You** rake **Jill** with **your** vicious claws!*
 * Target: ***Jack** rake**s** **you** with **his** vicious claws!*
 * Others: ***Jack** rake**s** **Jill** with **his** vicious claws!*
