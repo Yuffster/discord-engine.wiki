@@ -224,6 +224,13 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 * Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
 * Others: ***Jack** give**s** **Jill** a pep-talk.  **Her** glass is half-full!*
 
+#### %You pull%s out a box labeled, "%Your Awesome Things," and rifle%s through it.
+
+Capitalized differentiation of forms is most evidently useful when dealing with the first-person pronoun.  However, at this time only a contrived example is available.
+
+* Actor: ***You** pull out a box labeled, "**Your** Awesome Things," and rifle through it.**
+* Others: ***Jack** pull**s** out a box labeled, "**Jack's** Awesome Things," and rifle**s** through it.*
+
 #### %You rake%s %Name with %your vicious claws!
 
 * Actor: ***You** rake **Jill** with **your** vicious claws!*
