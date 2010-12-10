@@ -172,7 +172,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 * Target: ***The quick brown fox** jump**s** over **you**.*
 * Others:  ***The quick brown fox** jump**s** over **the lazy dog**.*
 
-#### %You carr%ies %Them up the hill.
+#### %You carr%ies %Name up the hill.
 
 * Actor: ***You** carr**y** **Jill** up the hill.*
 * Target: ***Jack** carr**ies** **you** up the hill.*
