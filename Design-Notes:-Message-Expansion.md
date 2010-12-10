@@ -136,17 +136,17 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   </thead>
   <tbody>
     <tr>
-      <td>???</td>
+      <td>%S</td>
       <td>-</td>
       <td>s</td>
     </tr>
    <tr>
-      <td>???</td>
+      <td>%IES</td>
       <td>y</td>
       <td>ies</td>
     </tr>
    <tr>
-      <td>???</td>
+      <td>%IS</td>
       <td>are</td>
       <td>is</td>
     </tr>
@@ -179,8 +179,8 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 * Target: ***Jack** danc**es** with **you**.*
 * Others: ***Jack** danc**es** with **Jill**.*
 
-#### %You tug%s on %your jacket and point%s at %Them with both hands.  %They're overcome with desire and clearly struggles to keep %their composure.
+#### %You tug%s on %your jacket and point%s at %Them with both hands.  %They're overcome with desire and clearly struggle%S to keep %their composure.
 
 * Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
 * Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggles to keep **your** composure.*
-* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggl_es_ to keep **her** composure.* (Notice the limitation due to the lack of target-based point-of-view transformations.)
+* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle to keep **her** composure.*
