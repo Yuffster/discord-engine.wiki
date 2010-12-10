@@ -52,6 +52,7 @@ I'm not a historian — this is just the style I've seen in most of the bases I'
 * You jump over $N.  *You jump over **the lazy dog**.*
 * $n jumps over you. ***The quick brown fox** jumps over you.*
 * $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
+* $n rakes $N with $s vicious claws! ***The quick brown fox rakes **the lazy dog** with its vicious claws!*
 
 Disco (aka Gollum) style
 -------
