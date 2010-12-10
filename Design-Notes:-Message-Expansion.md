@@ -40,3 +40,33 @@ CircleMUD-style
   </tbody>
 </table>
 
+### Limitations
+
+ Three messages must be explicitly set, one for the actor, one for the target, and one for others.  This creates redundancy.
+
+### Examples
+
+* You jump over $N.  *You jump over **the lazy dog**.*
+* $n jumps over you. ***The quick brown fox** jumps over you.*
+* $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
+
+DiscoMUD-style
+-------
+
+For our implementation, the aspiration is to enable one message to be sent to all players, with a straightforward format for content creators.
+
+To do this, we use **You** and the set of first-person pronouns as actor flags, and **They** and the set of second-person neutral pronouns as the target flag.
+
+### Examples
+
+#### %You jump%s over %Them. 
+
+* Actor: ***You** jump over **the lazy dog**.*
+* Target: ***The quick brown fox** jump**s** over **you**.*
+* Others:  ***The quick brown fox** jump**s** over **the lazy dog**.*
+
+#### %You carr%y %Them up the hill.
+
+* Actor: ***You** carr**y** **Jill** up the hill.*
+* Target: ***Jack** carr**ies** **you** up the hill.*
+* Others: ***Jack** carr**ies** **Jill** up the hill."
