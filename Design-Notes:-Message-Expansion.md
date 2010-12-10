@@ -103,7 +103,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   <thead>
     <td>tag</td>
     <td>actor</td>
-    <td>otherst</td>
+    <td>others</td>
   </thead>
   <tbody>
     <tr>
@@ -153,6 +153,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 ### Examples
 
+-
 
 #### %You jump%s over %Them. 
 
