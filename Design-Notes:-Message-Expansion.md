@@ -1,7 +1,5 @@
-
-CircleMUD-style Message Expansion -- Actor / Target
-==========
-
+CircleMUD-style
+-------
 <table>
   <thead>
     <td>form</td>
