@@ -92,6 +92,38 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   </tbody>
 </table>
 
+###  Point-of-View Transformations
+
+<table>
+  <thead>
+    <td>form</td>
+    <td>actor</td>
+    <td>target</td>
+  </thead>
+  <tbody>
+    <tr>
+      <td>%s</td>
+      <td>-</td>
+      <td>s</td>
+    </tr>
+   <tr>
+      <td>%es</td>
+      <td>-</td>
+      <td>es</td>
+    </tr>
+   <tr>
+      <td>%ies</td>
+      <td>y</td>
+      <td>ies</td>
+    </tr>
+   <tr>
+      <td>%is</td>
+      <td>are</td>
+      <td>is</td>
+    </tr>
+  </tbody>
+</table>
+
 ### Examples
 
 
