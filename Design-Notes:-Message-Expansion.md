@@ -59,7 +59,7 @@ Disco (aka Gollum) style
 
 For our implementation, the aspiration is to enable one message to be sent to all players, with a straightforward format for content creators.
 
-To do this, we use **You** and the set of second-person pronouns as actor flags, and **They** and the set of second-person neutral pronouns as the target flag.
+To do this, we use **You** and the set of second-person pronouns as actor flags, and **They** and the set of third-person neutral pronouns as the target flag.
 
 <table cellpadding=10>
   <thead>
