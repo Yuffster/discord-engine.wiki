@@ -3,7 +3,7 @@ Traditional Style
 
 I'm not a historian — this is just the style I've seen in most of the bases I've been spelunking through.  I've pieced the table together from the CircleMUD souls.c file.
 
-<table>
+<table cellpadding=10>
   <thead>
     <td>form</td>
     <td>actor</td>
@@ -60,7 +60,7 @@ For our implementation, the aspiration is to enable one message to be sent to al
 
 To do this, we use **You** and the set of second-person pronouns as actor flags, and **They** and the set of second-person neutral pronouns as the target flag.
 
-<table>
+<table cellpadding=10>
   <thead>
     <td>form</td>
     <td>actor</td>
@@ -102,8 +102,16 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td>%yourself</td>
       <td>%themself</td>
     </tr>
+    <tr>
+      <td>capitalization</td>
+      <td colspan=2 align="center"><i>dynamic</i></td>
+    </tr>
   </tbody>
 </table>
+
+### Dynamic Capitalization
+
+The first suitable alphabetically character following a punctuation mark (!, ., ?) will automatically be capitalized, eliminating the need for manual capitalization and allowing us to use capitalized tags for extra options. 
 
 ###  Point-of-View Transformations
 
@@ -111,7 +119,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 #### Actor
 
-<table>
+<table cellpadding=10>
   <thead>
     <td>tag</td>
     <td>actor</td>
@@ -138,7 +146,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 #### Target
 
-<table>
+<table cellpadding=10>
   <thead>
     <td>tag</td>
     <td>target</td>
