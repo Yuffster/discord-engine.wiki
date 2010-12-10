@@ -191,7 +191,7 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 * Target: ***Jack** carr**ies** **you** up the hill.*
 * Others: ***Jack** carr**ies** **Jill** up the hill.*
 
-#### %You dance%s with %Them.
+#### %You dance%s with %Name.
 
 * Actor: ***You** danc**e** with **Jill**.*
 * Target: ***Jack** danc**es** with **you**.*
@@ -208,3 +208,9 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 * Actor: ***You** tell **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
 * Target: ***Jack** tell**s** **you** that Santa isn't real.  **You** **are** overcome with grief.*
 * Others: ***Jack** tell**s** **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
+
+#### %You give%s %Name a pep-talk.  %Their glass is half-full!
+
+* Actor: ***You** give **Jill** a pep-talk.  **Jill's** glass is half-full!*
+* Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
+* Others: ***Jack** give**s** **Jill** a pep-talk.  **Jill's** glass is half-full!*
