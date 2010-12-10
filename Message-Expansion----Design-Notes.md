@@ -1,6 +1,5 @@
-Random notes from reading through CircleMUD's source code.  (NOTE: Most of these notes also apply to DikuMUDs.)
 
-Message Expansion -- Actor / Target
+CircleMUD-style Message Expansion -- Actor / Target
 ==========
 
 <table>
