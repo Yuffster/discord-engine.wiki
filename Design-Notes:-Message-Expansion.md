@@ -53,7 +53,7 @@ I'm not a historian — this is just the style I've seen in most of the bases I'
 * $n jumps over you. ***The quick brown fox** jumps over you.*
 * $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
 
-DiscoMUD-style
+Disco (aka Gollum) style
 -------
 
 For our implementation, the aspiration is to enable one message to be sent to all players, with a straightforward format for content creators.
@@ -96,6 +96,8 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 </table>
 
 ###  Point-of-View Transformations
+
+&nbsp;
 
 #### Actor
 
@@ -153,7 +155,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 ### Examples
 
--
+&nbsp;
 
 #### %You jump%s over %Them. 
 
