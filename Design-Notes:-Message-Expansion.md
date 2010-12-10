@@ -55,7 +55,42 @@ DiscoMUD-style
 
 For our implementation, the aspiration is to enable one message to be sent to all players, with a straightforward format for content creators.
 
-To do this, we use **You** and the set of first-person pronouns as actor flags, and **They** and the set of second-person neutral pronouns as the target flag.
+To do this, we use **You** and the set of second-person pronouns as actor flags, and **They** and the set of second-person neutral pronouns as the target flag.
+
+<table>
+  <thead>
+    <td>form</td>
+    <td>actor</td>
+    <td>target</td>
+  </thead>
+  <tbody>
+    <tr>
+      <td>name (John)</td>
+      <td>%You</td>
+      <td>%Their</td>
+    </tr>
+    <tr>
+      <td>subjective (he)</td>
+      <td>%you</td>
+      <td>%they</td>
+    </tr>
+    <tr>
+      <td>objective (him)</td>
+      <td>???</td>
+      <td>%them</td>
+    </tr>
+    <tr>
+      <td>possessive (his)</td>
+      <td>%your</td>
+      <td>%their</td>
+    </tr>
+    <tr>
+      <td>reflexive (himself)</td>
+      <td>%yourself</td>
+      <td>%themself</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Examples
 
