@@ -153,8 +153,12 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   </tbody>
 </table>
 
-### Examples
+### Limitations
 
+* It's necessary to resort to archaic "thou" as an objective first-person pronoun in order to differentiate from the subjective "you".
+* There's no clear, intuitive way to handle the target set of point-of-view transformations.
+
+### Examples
 &nbsp;
 
 #### %You jump%s over %Them. 
