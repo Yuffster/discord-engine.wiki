@@ -76,4 +76,4 @@ To do this, we use **You** and the set of first-person pronouns as actor flags, 
 
 * Actor: ***You** danc**e** with **Jill**.*
 * Target: ***Jack** danc**es** with **you**.*
-* Others: ***Jack danc**es** with **Jill**.*
+* Others: ***Jack** danc**es** with **Jill**.*
