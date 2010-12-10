@@ -200,9 +200,9 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 
 #### %You tug%s on %your jacket and point%s at %Name with both hands.  %Name%'S overcome with desire and clearly struggle%S to keep %their composure.
 
-* Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
+* Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.*
 * Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggle to keep **your** composure.*
-* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
+* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.*
 
 #### %You tell%s %Name that Santa isn't real.  %they %IS overcome with grief.
 
