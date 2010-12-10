@@ -166,7 +166,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 ### Examples
 &nbsp;
 
-#### %You jump%s over %Them. 
+#### %You jump%s over %Name. 
 
 * Actor: ***You** jump over **the lazy dog**.*
 * Target: ***The quick brown fox** jump**s** over **you**.*
