@@ -70,7 +70,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   <tbody>
     <tr>
       <td>name (John)</td>
-      <td>%You</td>
+      <td>%Actor</td>
       <td>%Name</td>
     </tr>
     <tr>
@@ -83,10 +83,15 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td>%thee</td>
       <td>%them</td>
     </tr>
-   <tr>
+    <tr>
       <td>contraction (name is)</td>
-      <td>%you%'s</td>
+      <td>%Actor%'s</td>
       <td>%Name%'S</td>
+    </tr>
+    <tr>
+      <td>contraction (he's)</td>
+      <td>%you%'s</td>
+      <td>%they%'S</td>
     </tr>
     <tr>
       <td>possessive (his)</td>
