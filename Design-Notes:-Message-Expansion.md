@@ -261,7 +261,7 @@ First-Person Style
 
 By rephrasing messages in the first person from the perspective of the actor, we gain access to differentiated forms for the actor subjective and the actor objective.
 
-While we still have to utilize case differentiation, we can avoid the use of the archaic "thou".
+While we still have to utilize case differentiation, we can avoid the use of the archaic "thou".  However, we *lose* the important case differentiation between You / you, having to resort to the nonintuitive I / i.
 
 <table cellpadding=10>
   <thead>
