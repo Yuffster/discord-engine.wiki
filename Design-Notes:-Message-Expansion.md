@@ -240,9 +240,9 @@ To override dynamic capitalization, capitalization override operators may be use
 
 #### %You pull%s out a box labeled, "%Your Awesome Things," and rifle%s through it.
 
-Capitalized differentiation of forms is most evidently useful when dealing with the first-person pronoun.  However, at this time only a contrived example is available.
+Capitalized differentiation of forms is most evidently useful when dealing with the second-person pronoun.  However, at this time only a contrived example is available.
 
-* Actor: ***You** pull out a box labeled, "**Your** Awesome Things," and rifle through it.**
+* Actor: ***You** pull out a box labeled, "**Your** Awesome Things," and rifle through it.*
 * Others: ***Jack** pull**s** out a box labeled, "**Jack's** Awesome Things," and rifle**s** through it.*
 
 #### %You rake%s %Name with %your vicious claws!
