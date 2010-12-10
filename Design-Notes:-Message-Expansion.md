@@ -184,3 +184,9 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 * Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
 * Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggles to keep **your** composure.*
 * Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle to keep **her** composure.*
+
+#### %You tell%s %Them that Santa isn't real.  %They %IS overcome with grief.
+
+* Actor: ***You** tell **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
+* Target: ***Jack** tell**s** **you** that Santa isn't real.  **You** **are** overcome with grief.*
+* Others: ***Jack** tell**s** **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
