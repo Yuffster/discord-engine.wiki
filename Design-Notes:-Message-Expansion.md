@@ -77,3 +77,9 @@ To do this, we use **You** and the set of first-person pronouns as actor flags, 
 * Actor: ***You** danc**e** with **Jill**.*
 * Target: ***Jack** danc**es** with **you**.*
 * Others: ***Jack** danc**es** with **Jill**.*
+
+#### %You tug%s on %your jacket and point%s at %Them with both hands.
+
+* Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.*
+* Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.*
+* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.*
