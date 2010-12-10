@@ -139,7 +139,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 * Target: ***Jack** carr**ies** **you** up the hill.*
 * Others: ***Jack** carr**ies** **Jill** up the hill.*
 
-#### %You danc%es with %Them.
+#### %You dance%s with %Them.
 
 * Actor: ***You** danc**e** with **Jill**.*
 * Target: ***Jack** danc**es** with **you**.*
