@@ -59,6 +59,7 @@ To do this, we use **You** and the set of first-person pronouns as actor flags, 
 
 ### Examples
 
+
 #### %You jump%s over %Them. 
 
 * Actor: ***You** jump over **the lazy dog**.*
@@ -69,4 +70,10 @@ To do this, we use **You** and the set of first-person pronouns as actor flags, 
 
 * Actor: ***You** carr**y** **Jill** up the hill.*
 * Target: ***Jack** carr**ies** **you** up the hill.*
-* Others: ***Jack** carr**ies** **Jill** up the hill."
+* Others: ***Jack** carr**ies** **Jill** up the hill.*
+
+#### %You danc%es with %Them.
+
+* Actor: ***You** danc**e** with **Jill**.*
+* Target: ***Jack** danc**es** with **you**.*
+* Others: ***Jack danc**es** with **Jill**.*
