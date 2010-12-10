@@ -107,6 +107,10 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td>capitalization</td>
       <td colspan=2 align="center"><i>dynamic</i></td>
     </tr>
+    <tr>
+      <td>override capitalization</td>
+      <td colspan=2 align="center">%&lt;tag&gt;%u / %&lt;tag&gt;%U</td>
+    </tr>
   </tbody>
 </table>
 
