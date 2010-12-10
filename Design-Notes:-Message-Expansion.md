@@ -1,5 +1,8 @@
-CircleMUD-style
+Traditional Style
 -------
+
+I'm not a historian — this is just the style I've seen in most of the bases I've been spelunking through.  I've pieced the table together from the CircleMUD souls.c file.
+
 <table>
   <thead>
     <td>form</td>
@@ -94,11 +97,13 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 ###  Point-of-View Transformations
 
+#### Actor
+
 <table>
   <thead>
-    <td>form</td>
+    <td>tag</td>
     <td>actor</td>
-    <td>target</td>
+    <td>otherst</td>
   </thead>
   <tbody>
     <tr>
@@ -113,6 +118,33 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
     </tr>
    <tr>
       <td>%is</td>
+      <td>are</td>
+      <td>is</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Target
+
+<table>
+  <thead>
+    <td>tag</td>
+    <td>target</td>
+    <td>others</td>
+  </thead>
+  <tbody>
+    <tr>
+      <td>???</td>
+      <td>-</td>
+      <td>s</td>
+    </tr>
+   <tr>
+      <td>???</td>
+      <td>y</td>
+      <td>ies</td>
+    </tr>
+   <tr>
+      <td>???</td>
       <td>are</td>
       <td>is</td>
     </tr>
