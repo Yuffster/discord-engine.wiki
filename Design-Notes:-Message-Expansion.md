@@ -54,7 +54,7 @@ I'm not a historian — this is just the style I've seen in most of the bases I'
 * $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
 * $n rakes $N with $s vicious claws! ***The quick brown fox** rakes **the lazy dog** with **its** vicious claws!*
 
-Disco (aka Gollum) style
+"Gollum" style
 -------
 
 For our implementation, the aspiration is to enable one message to be sent to all players, with a straightforward format for content creators.
@@ -250,3 +250,67 @@ Capitalized differentiation of forms is most evidently useful when dealing with 
 * Actor: ***You** rake **Jill** with **your** vicious claws!*
 * Target: ***Jack** rake**s** **you** with **his** vicious claws!*
 * Others: ***Jack** rake**s** **Jill** with **his** vicious claws!*
+
+First-Person Style
+-------
+
+By rephrasing messages in the first person from the perspective of the actor, we gain access to differentiated forms for the actor subjective and the actor objective.
+
+While we still have to utilize case differentiation, we can avoid the use of the archaic "thou".
+
+<table cellpadding=10>
+  <thead>
+    <td>form</td>
+    <td>actor</td>
+    <td>target</td>
+  </thead>
+  <tbody>
+    <tr>
+      <td>name (John)</td>
+      <td>%Actor</td>
+      <td>%Name</td>
+    </tr>
+    <tr>
+      <td>subjective (he)</td>
+      <td>%I</td>
+      <td>%they</td>
+    </tr>
+    <tr>
+      <td>objective (him)</td>
+      <td>%me</td>
+      <td>%them</td>
+    </tr>
+   <tr>
+      <td>contraction (name is)</td>
+      <td>%I%'m</td>
+      <td>%Name%'s</td>
+    </tr>
+    <tr>
+      <td>possessive (his)</td>
+      <td>%my</td>
+      <td>%their</td>
+    </tr>
+    <tr>
+      <td>possessive (name)</td>
+      <td>%My</td>
+      <td>%Their</td>
+    </tr>
+    <tr>
+      <td>reflexive (himself)</td>
+      <td>%myself</td>
+      <td>%themself</td>
+    </tr>
+    <tr>
+      <td>capitalization</td>
+      <td colspan=2 align="center"><i>dynamic</i></td>
+    </tr>
+    <tr>
+      <td>capitalization (first letter)</td>
+      <td colspan=2 align="center">%&lt;tag&gt;%u / %&lt;tag&gt;%U</td>
+    </tr>
+    <tr>
+      <td>capitalization (word)</td>
+      <td colspan=2 align="center">%&lt;tag&gt;%lc / %&lt;tag&gt;%UC</td>
+    </tr>
+  </tbody>
+</table>
