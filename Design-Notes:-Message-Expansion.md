@@ -108,15 +108,25 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td colspan=2 align="center"><i>dynamic</i></td>
     </tr>
     <tr>
-      <td>override capitalization</td>
+      <td>capitalization (first letter)</td>
       <td colspan=2 align="center">%&lt;tag&gt;%u / %&lt;tag&gt;%U</td>
+    </tr>
+    <tr>
+      <td>capitalization (word)</td>
+      <td colspan=2 align="center">%&lt;tag&gt;%lc / %&lt;tag&gt;%UC</td>
     </tr>
   </tbody>
 </table>
 
-### Dynamic Capitalization
+### Capitalization
+
+#### Dynamic
 
 The first suitable alphabetically character following a punctuation mark (!, ., ?) will automatically be capitalized, eliminating the need for manual capitalization and allowing us to use capitalized tags for extra options. 
+
+#### Override
+
+To override dynamic capitalization, capitalization override operators may be used.  For example, whereas %Name might print as O'Connor, %Name%u would print as "o'Connor", %Name%UC would print as "O'CONNOR",  %name%lc as "o'connor".
 
 ###  Point-of-View Transformations
 
