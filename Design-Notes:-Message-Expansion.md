@@ -76,7 +76,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
     </tr>
     <tr>
       <td>objective (him)</td>
-      <td>???</td>
+      <td>%thee</td>
       <td>%them</td>
     </tr>
     <tr>
