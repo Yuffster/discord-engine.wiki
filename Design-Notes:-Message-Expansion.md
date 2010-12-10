@@ -214,3 +214,11 @@ The first suitable alphabetically character following a punctuation mark (!, ., 
 * Actor: ***You** give **Jill** a pep-talk.  **Jill's** glass is half-full!*
 * Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
 * Others: ***Jack** give**s** **Jill** a pep-talk.  **Jill's** glass is half-full!*
+
+#### %You give%s %Name a pep-talk.  %their glass is half-full!
+
+(Notice how the change in capitalization effects the transformation.)
+
+* Actor: ***You** give **Jill** a pep-talk.  **Her** glass is half-full!*
+* Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
+* Others: ***Jack** give**s** **Jill** a pep-talk.  **Her** glass is half-full!*
