@@ -183,4 +183,4 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
 
 * Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
 * Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggles to keep **your** composure.*
-* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggles to keep **her** composure.*
+* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggl_es_ to keep **her** composure.* (Notice the limitation due to the lack of target-based point-of-view transformations.)
