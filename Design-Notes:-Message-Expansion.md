@@ -70,7 +70,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
   <tbody>
     <tr>
       <td>name (John)</td>
-      <td>%Actor</td>
+      <td>%You</td>
       <td>%Name</td>
     </tr>
     <tr>
@@ -85,7 +85,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
     </tr>
     <tr>
       <td>contraction (name is)</td>
-      <td>%Actor%'s</td>
+      <td>%You%'s</td>
       <td>%Name%'S</td>
     </tr>
     <tr>
@@ -99,7 +99,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td>%their</td>
     </tr>
     <tr>
-      <td>possessive (name)</td>
+      <td>possessive (name's)</td>
       <td>%Your</td>
       <td>%Their</td>
     </tr>
@@ -272,12 +272,12 @@ While we still have to utilize case differentiation, we can avoid the use of the
   <tbody>
     <tr>
       <td>name (John)</td>
-      <td>%Actor</td>
+      <td>%I</td>
       <td>%Name</td>
     </tr>
     <tr>
       <td>subjective (he)</td>
-      <td>%I</td>
+      <td>%i</td>
       <td>%they</td>
     </tr>
     <tr>
@@ -289,6 +289,11 @@ While we still have to utilize case differentiation, we can avoid the use of the
       <td>contraction (name is)</td>
       <td>%I%'m</td>
       <td>%Name%'s</td>
+    </tr>
+    <tr>
+      <td>contraction (he is)</td>
+      <td>%i%'m</td>
+      <td>%name%'s</td>
     </tr>
     <tr>
       <td>possessive (his)</td>
