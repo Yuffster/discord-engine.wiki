@@ -71,7 +71,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
     <tr>
       <td>name (John)</td>
       <td>%You</td>
-      <td>%Name</td>
+      <td>%Name / %They</td>
     </tr>
     <tr>
       <td>subjective (he)</td>
@@ -86,7 +86,7 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
     <tr>
       <td>contraction (name is)</td>
       <td>%You%'s</td>
-      <td>%Name%'S</td>
+      <td>%Name%'S / %They%'S</td>
     </tr>
     <tr>
       <td>contraction (he's)</td>
