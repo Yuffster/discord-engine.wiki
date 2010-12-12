@@ -151,6 +151,10 @@ To override dynamic capitalization, capitalization override operators may be use
       <td>-</td>
       <td>s</td>
     </tr>
+     <td>%es</td>
+      <td>-</td>
+      <td>es</td>
+    </tr>
    <tr>
       <td>%ies</td>
       <td>y</td>
@@ -175,6 +179,10 @@ To override dynamic capitalization, capitalization override operators may be use
   <tbody>
     <tr>
       <td>%S</td>
+      <td>-</td>
+      <td>s</td>
+    </tr>
+    <td>%ES</td>
       <td>-</td>
       <td>s</td>
     </tr>
