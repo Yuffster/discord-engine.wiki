@@ -99,6 +99,11 @@ To do this, we use **You** and the set of second-person pronouns as actor flags,
       <td>%their</td>
     </tr>
     <tr>
+      <td>possessive (his/hers)</td>
+      <td>%yours</td>
+      <td>%theirs</td>
+    </tr>
+    <tr>
       <td>possessive (name's)</td>
       <td>%Your</td>
       <td>%Their</td>
