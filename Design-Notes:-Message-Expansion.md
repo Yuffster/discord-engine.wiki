@@ -165,6 +165,11 @@ To override dynamic capitalization, capitalization override operators may be use
       <td>are</td>
       <td>is</td>
     </tr>
+    <tr>
+      <td>%has</td>
+      <td>have</td>
+      <td>has</td>
+    </tr>
   </tbody>
 </table>
 
@@ -195,6 +200,11 @@ To override dynamic capitalization, capitalization override operators may be use
       <td>%IS</td>
       <td>are</td>
       <td>is</td>
+    </tr>
+    <tr>
+      <td>%HAS</td>
+      <td>have</td>
+      <td>has</td>
     </tr>
   </tbody>
 </table>
