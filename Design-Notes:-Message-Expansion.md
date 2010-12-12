@@ -184,7 +184,7 @@ To override dynamic capitalization, capitalization override operators may be use
     </tr>
     <td>%ES</td>
       <td>-</td>
-      <td>s</td>
+      <td>es</td>
     </tr>
    <tr>
       <td>%IES</td>
