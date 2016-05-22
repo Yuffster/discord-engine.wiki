@@ -279,7 +279,7 @@ Capitalized differentiation of forms is most evidently useful when dealing with 
 * Target: **Jack** rake**s** **you** with **his** vicious claws!
 * Others: **Jack** rake**s** **Jill** with **his** vicious claws!
 
-#### %You %has a broken crown.  %Name %HAS no injuries.
+#### %You %has a broken crown, while %Name %HAS no injuries.
 
 * Actor: **You** **have** a broken crown, while **Jill** **has** no injuries.
 * Target: **Jack** **has** a broken crown, while **you** **have** no injuries.
