@@ -49,10 +49,10 @@ I'm not a historian — this is just the style I've seen in most of the bases I'
 
 ### Examples
 
-* You jump over $N.  *You jump over **the lazy dog**.*
-* $n jumps over you. ***The quick brown fox** jumps over you.*
-* $n jumps over $N.   ***The quick brown fox** jumps over **the lazy dog**.*
-* $n rakes $N with $s vicious claws! ***The quick brown fox** rakes **the lazy dog** with **its** vicious claws!*
+* You jump over $N.  You jump over **the lazy dog**.
+* $n jumps over you. **The quick brown fox** jumps over you.
+* $n jumps over $N.   **The quick brown fox** jumps over **the lazy dog**.
+* $n rakes $N with $s vicious claws! **The quick brown fox** rakes **the lazy dog** with **its** vicious claws!
 
 "Gollum" style
 -------
@@ -224,66 +224,66 @@ To override dynamic capitalization, capitalization override operators may be use
 
 #### %You jump%s over %Name. 
 
-* Actor: ***You** jump over **the lazy dog**.*
-* Target: ***The quick brown fox** jump**s** over **you**.*
-* Others:  ***The quick brown fox** jump**s** over **the lazy dog**.*
+* Actor: **You** jump over **the lazy dog**.
+* Target: **The quick brown fox** jump**s** over **you**.
+* Others:  **The quick brown fox** jump**s** over **the lazy dog**.
 
 #### %You carr%ies %Name up the hill.
 
-* Actor: ***You** carr**y** **Jill** up the hill.*
-* Target: ***Jack** carr**ies** **you** up the hill.*
-* Others: ***Jack** carr**ies** **Jill** up the hill.*
+* Actor: **You** carr**y** **Jill** up the hill.
+* Target: **Jack** carr**ies** **you** up the hill.
+* Others: **Jack** carr**ies** **Jill** up the hill.
 
 #### %You dance%s with %Name.
 
-* Actor: ***You** danc**e** with **Jill**.*
-* Target: ***Jack** danc**es** with **you**.*
-* Others: ***Jack** danc**es** with **Jill**.*
+* Actor: **You** danc**e** with **Jill**.
+* Target: **Jack** danc**es** with **you**.
+* Others: **Jack** danc**es** with **Jill**.
 
 #### %You tug%s on %your jacket and point%s at %Name with both hands.  %Name%'S overcome with desire and clearly struggle%S to keep %their composure.
 
-* Actor: ***You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.*
-* Target: ***Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggle to keep **your** composure.*
-* Others: ***Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.*
+* Actor: **You** tug on **your** jacket and point at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.
+* Target: **Jack** tug**s** on **his** jacket and point**s** at **you** with both hands.  **You're** overcome with desire and clearly struggle to keep **your** composure.
+* Others: **Jack** tug**s** on **his** jacket and point**s** at **Jill** with both hands.  **Jill's** overcome with desire and clearly struggle**s** to keep **her** composure.
 
 #### %You tell%s %Name that Santa isn't real.  %they %IS overcome with grief.
 
-* Actor: ***You** tell **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
-* Target: ***Jack** tell**s** **you** that Santa isn't real.  **You** **are** overcome with grief.*
-* Others: ***Jack** tell**s** **Jill** that Santa isn't real.  **She** **is** overcome with grief.*
+* Actor: **You** tell **Jill** that Santa isn't real.  **She** **is** overcome with grief.
+* Target: **Jack** tell**s** **you** that Santa isn't real.  **You** **are** overcome with grief.
+* Others: **Jack** tell**s** **Jill** that Santa isn't real.  **She** **is** overcome with grief.
 
 #### %You give%s %Name a pep-talk.  %Their glass is half-full!
 
-* Actor: ***You** give **Jill** a pep-talk.  **Jill's** glass is half-full!*
-* Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
-* Others: ***Jack** give**s** **Jill** a pep-talk.  **Jill's** glass is half-full!*
+* Actor: **You** give **Jill** a pep-talk.  **Jill's** glass is half-full!
+* Target: **Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!
+* Others: **Jack** give**s** **Jill** a pep-talk.  **Jill's** glass is half-full!
 
 #### %You give%s %Name a pep-talk.  %their glass is half-full!
 
 (Notice how the change in capitalization affects the transformation.)
 
-* Actor: ***You** give **Jill** a pep-talk.  **Her** glass is half-full!*
-* Target: ***Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!*
-* Others: ***Jack** give**s** **Jill** a pep-talk.  **Her** glass is half-full!*
+* Actor: **You** give **Jill** a pep-talk.  **Her** glass is half-full!
+* Target: **Jack** give**s** **you** a pep-talk.  **Your** glass is half-full!
+* Others: **Jack** give**s** **Jill** a pep-talk.  **Her** glass is half-full!
 
 #### %You pull%s out a box labeled, "%Your Awesome Things," and rifle%s through it.
 
 Capitalized differentiation of forms is most evidently useful when dealing with the second-person pronoun.  However, at this time only a contrived example is available.
 
-* Actor: ***You** pull out a box labeled, "**Your** Awesome Things," and rifle through it.*
-* Others: ***Jack** pull**s** out a box labeled, "**Jack's** Awesome Things," and rifle**s** through it.*
+* Actor: **You** pull out a box labeled, "**Your** Awesome Things," and rifle through it.
+* Others: **Jack** pull**s** out a box labeled, "**Jack's** Awesome Things," and rifle**s** through it.
 
 #### %You rake%s %Name with %your vicious claws!
 
-* Actor: ***You** rake **Jill** with **your** vicious claws!*
-* Target: ***Jack** rake**s** **you** with **his** vicious claws!*
-* Others: ***Jack** rake**s** **Jill** with **his** vicious claws!*
+* Actor: **You** rake **Jill** with **your** vicious claws!
+* Target: **Jack** rake**s** **you** with **his** vicious claws!
+* Others: **Jack** rake**s** **Jill** with **his** vicious claws!
 
 #### %You %has a broken crown.  %Name %HAS no injuries.
 
-* Actor: ***You** **have** a broken crown, while **Jill** **has** no injuries.*
-* Target: ***Jack** **has** a broken crown, while **you** **have** no injuries.*
-* Others: ***Jack** **has** a broken crown, while **Jill** **has** no injuries.*
+* Actor: **You** **have** a broken crown, while **Jill** **has** no injuries.
+* Target: **Jack** **has** a broken crown, while **you** **have** no injuries.
+* Others: **Jack** **has** a broken crown, while **Jill** **has** no injuries.
 
 First-Person Style
 -------
